@@ -29,7 +29,7 @@ np.random.seed(1)
 warnings.simplefilter("ignore")
 
 # Get API key from environment variable or use as fallback
-OPENAI_API_KEY = os.getenv("OPENAI_API_KEY", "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")
+OPENAI_API_KEY = os.getenv("OPENAI_API_KEY", "sk-proj-****************")
 
 # Initialize session state if needed
 if 'Bot_name' not in st.session_state:
