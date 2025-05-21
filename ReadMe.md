@@ -1,4 +1,4 @@
-# Hackathon- Speaking BOT of any domain
+# Speaking BOT of any domain
 This repo contains code commits for Speaking BOT of any domain
 
 # Install the dependency :
